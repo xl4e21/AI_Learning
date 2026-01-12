@@ -1,15 +1,15 @@
 <!--
 CO_OP_TRANSLATOR_METADATA:
 {
-  "original_hash": "12477b7fa0b2fcfa2aafba13be6a1bb4",
-  "translation_date": "2025-12-19T13:09:03+00:00",
+  "original_hash": "054860715e642de31fa8e15c6d01f2b1",
+  "translation_date": "2026-01-05T14:58:05+00:00",
   "source_file": "README.md",
   "language_code": "ur"
 }
 -->
-![ابتدائیوں کے لیے جنریٹو AI](../../translated_images/repo-thumbnailv4-fixed.11f1ce6a85d01461c33c11943bb61f2b6d6dcce3a3b25cd27e627031f41f8e00.ur.png)
+![ابتدائی افراد کے لیے جنریٹو AI](../../translated_images/repo-thumbnailv4-fixed.11f1ce6a85d01461.ur.png)
 
-### 21 اسباق جو آپ کو جنریٹو AI ایپلیکیشنز بنانے کے لیے ہر چیز سکھاتے ہیں
+### 21 اسباق جو آپ کو جنریٹو AI ایپلیکیشنز بنانے کے لیے سب کچھ سکھاتے ہیں
 
 [![GitHub license](https://img.shields.io/github/license/microsoft/Generative-AI-For-Beginners.svg)](https://github.com/microsoft/Generative-AI-For-Beginners/blob/master/LICENSE?WT.mc_id=academic-105485-koreyst)
 [![GitHub contributors](https://img.shields.io/github/contributors/microsoft/Generative-AI-For-Beginners.svg)](https://GitHub.com/microsoft/Generative-AI-For-Beginners/graphs/contributors/?WT.mc_id=academic-105485-koreyst)
@@ -23,98 +23,108 @@ CO_OP_TRANSLATOR_METADATA:
 
 [![Microsoft Foundry Discord](https://dcbadge.limes.pink/api/server/nTYy5BXMWG)](https://discord.gg/nTYy5BXMWG)
 
-### 🌐 کثیراللسانی معاونت
+### 🌐 کثیراللسانی سپورٹ
 
-#### GitHub ایکشن کے ذریعے معاونت یافتہ (خودکار اور ہمیشہ تازہ ترین)
+#### GitHub ایکشن کے ذریعے سپورٹ یافتہ (خودکار اور ہمیشہ اپ ٹو ڈیٹ)
 
 <!-- CO-OP TRANSLATOR LANGUAGES TABLE START -->
 [Arabic](../ar/README.md) | [Bengali](../bn/README.md) | [Bulgarian](../bg/README.md) | [Burmese (Myanmar)](../my/README.md) | [Chinese (Simplified)](../zh/README.md) | [Chinese (Traditional, Hong Kong)](../hk/README.md) | [Chinese (Traditional, Macau)](../mo/README.md) | [Chinese (Traditional, Taiwan)](../tw/README.md) | [Croatian](../hr/README.md) | [Czech](../cs/README.md) | [Danish](../da/README.md) | [Dutch](../nl/README.md) | [Estonian](../et/README.md) | [Finnish](../fi/README.md) | [French](../fr/README.md) | [German](../de/README.md) | [Greek](../el/README.md) | [Hebrew](../he/README.md) | [Hindi](../hi/README.md) | [Hungarian](../hu/README.md) | [Indonesian](../id/README.md) | [Italian](../it/README.md) | [Japanese](../ja/README.md) | [Kannada](../kn/README.md) | [Korean](../ko/README.md) | [Lithuanian](../lt/README.md) | [Malay](../ms/README.md) | [Malayalam](../ml/README.md) | [Marathi](../mr/README.md) | [Nepali](../ne/README.md) | [Nigerian Pidgin](../pcm/README.md) | [Norwegian](../no/README.md) | [Persian (Farsi)](../fa/README.md) | [Polish](../pl/README.md) | [Portuguese (Brazil)](../br/README.md) | [Portuguese (Portugal)](../pt/README.md) | [Punjabi (Gurmukhi)](../pa/README.md) | [Romanian](../ro/README.md) | [Russian](../ru/README.md) | [Serbian (Cyrillic)](../sr/README.md) | [Slovak](../sk/README.md) | [Slovenian](../sl/README.md) | [Spanish](../es/README.md) | [Swahili](../sw/README.md) | [Swedish](../sv/README.md) | [Tagalog (Filipino)](../tl/README.md) | [Tamil](../ta/README.md) | [Telugu](../te/README.md) | [Thai](../th/README.md) | [Turkish](../tr/README.md) | [Ukrainian](../uk/README.md) | [Urdu](./README.md) | [Vietnamese](../vi/README.md)
+
+> **مقامی طور پر کلون کرنا چاہتے ہیں؟**
+
+> اس ریپوزیٹری میں 50+ زبانوں کے ترجمے شامل ہیں جو ڈاؤن لوڈ کا حجم نمایاں طور پر بڑھاتے ہیں۔ بغیر ترجمے کے کلون کرنے کے لیے sparse checkout استعمال کریں:
+> ```bash
+> git clone --filter=blob:none --sparse https://github.com/microsoft/generative-ai-for-beginners.git
+> cd generative-ai-for-beginners
+> git sparse-checkout set --no-cone '/*' '!translations' '!translated_images'
+> ```
+> اس سے آپ کو کورس مکمل کرنے کے لیے تمام ضروری مواد تیز تر ڈاؤن لوڈ کے ساتھ مل جائے گا۔
 <!-- CO-OP TRANSLATOR LANGUAGES TABLE END -->
 
-# ابتدائیوں کے لیے جنریٹو AI (ورژن 3) - ایک کورس
+# ابتدائی افراد کے لیے جنریٹو AI (ورژن 3) - ایک کورس
 
-Microsoft Cloud Advocates کی جانب سے 21 اسباق پر مشتمل جامع کورس کے ذریعے جنریٹو AI ایپلیکیشنز بنانے کے بنیادی اصول سیکھیں۔
+Microsoft Cloud Advocates کے ذریعہ ہمارے 21 اسباق پر مشتمل جامع کورس کے ساتھ جنریٹو AI ایپلیکیشنز بنانے کے بنیادی اصول سیکھیں۔
 
-## 🌱 شروعات
+## 🌱 آغاز
 
-اس کورس میں 21 اسباق ہیں۔ ہر سبق اپنا موضوع رکھتا ہے، لہٰذا جہاں چاہیں شروع کریں!
+یہ کورس 21 اسباق پر مشتمل ہے۔ ہر سبق اپنی ایک موضوع پر مشتمل ہے، لہٰذا جہاں چاہیں شروع کریں!
 
-اسباق کو یا تو "سیکھیں" کے طور پر لیبل کیا گیا ہے جو جنریٹو AI کے تصور کی وضاحت کرتے ہیں یا "بنائیں" کے طور پر جو ایک تصور اور کوڈ کی مثالیں دونوں **Python** اور **TypeScript** میں ممکن ہو تو فراہم کرتے ہیں۔
+سبق کو "Learn" یعنی سیکھنے والے اسباق یا "Build" یعنی بنانے والے اسباق میں تقسیم کیا گیا ہے، جو کہ جنریٹو AI کے تصور کی وضاحت اور ممکن ہو تو **Python** اور **TypeScript** دونوں میں کوڈ کے مثالیں دیتے ہیں۔
 
-.NET ڈویلپرز کے لیے [Generative AI for Beginners (.NET Edition)](https://github.com/microsoft/Generative-AI-for-beginners-dotnet?WT.mc_id=academic-105485-koreyst) دیکھیں!
+.NET ڈویلپرز کے لیے، ملاحظہ کریں [Generative AI for Beginners (.NET Edition)](https://github.com/microsoft/Generative-AI-for-beginners-dotnet?WT.mc_id=academic-105485-koreyst)!
 
-ہر سبق میں اضافی سیکھنے کے اوزار کے ساتھ "مزید سیکھتے رہیں" کا سیکشن بھی شامل ہے۔
+ہر سبق میں اضافی سیکھنے کے ذرائع کے ساتھ "Keep Learning" سیکشن بھی شامل ہے۔
 
 ## آپ کو کیا چاہیے
-### اس کورس کا کوڈ چلانے کے لیے، آپ درج ذیل میں سے کوئی بھی استعمال کر سکتے ہیں:
+### اس کورس کے کوڈ کو چلانے کے لیے آپ ان میں سے کوئی بھی استعمال کر سکتے ہیں:
  - [Azure OpenAI Service](https://aka.ms/genai-beginners/azure-open-ai?WT.mc_id=academic-105485-koreyst) - **اسباق:** "aoai-assignment"
  - [GitHub Marketplace Model Catalog](https://aka.ms/genai-beginners/gh-models?WT.mc_id=academic-105485-koreyst) - **اسباق:** "githubmodels"
  - [OpenAI API](https://aka.ms/genai-beginners/open-ai?WT.mc_id=academic-105485-koreyst) - **اسباق:** "oai-assignment" 
    
-- Python یا TypeScript کی بنیادی معلومات مددگار ہے - \*مکمل ابتدائیوں کے لیے یہ [Python](https://aka.ms/genai-beginners/python?WT.mc_id=academic-105485-koreyst) اور [TypeScript](https://aka.ms/genai-beginners/typescript?WT.mc_id=academic-105485-koreyst) کورسز دیکھیں
-- اپنا GitHub اکاؤنٹ تاکہ آپ اس پورے ریپو کو [fork](https://aka.ms/genai-beginners/github?WT.mc_id=academic-105485-koreyst) کر سکیں
+- Python یا TypeScript کی بنیادی معلومات مددگار ہے - *مکمل ابتدائی افراد کے لیے یہ [Python](https://aka.ms/genai-beginners/python?WT.mc_id=academic-105485-koreyst) اور [TypeScript](https://aka.ms/genai-beginners/typescript?WT.mc_id=academic-105485-koreyst) کورسز دیکھیں*
+- اپنا GitHub اکاؤنٹ تاکہ آپ پورے ریپو کو [fork](https://aka.ms/genai-beginners/github?WT.mc_id=academic-105485-koreyst) کر سکیں
 
-ہم نے آپ کی ترقیاتی ماحول کی ترتیب میں مدد کے لیے ایک **[کورس سیٹ اپ](./00-course-setup/README.md?WT.mc_id=academic-105485-koreyst)** سبق تیار کیا ہے۔
+ہم نے آپ کی ترقیاتی ماحول کی ترتیب میں مدد کے لیے ایک **[Course Setup](./00-course-setup/README.md?WT.mc_id=academic-105485-koreyst)** سبق تیار کیا ہے۔
 
-بعد میں آسانی سے تلاش کرنے کے لیے اس ریپو کو [ستارہ (🌟) دینا نہ بھولیں](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars?WT.mc_id=academic-105485-koreyst)۔
+آسانی کے لیے پہلے اسٹار (🌟) کرنا مت بھولیں تاکہ بعد میں تلاش کرنا آسان ہو۔
 
 ## 🧠 تعیناتی کے لیے تیار؟
 
-اگر آپ مزید جدید کوڈ نمونے تلاش کر رہے ہیں، تو ہمارے [جنریٹو AI کوڈ نمونوں کے مجموعے](https://aka.ms/genai-beg-code?WT.mc_id=academic-105485-koreyst) کو دیکھیں جو دونوں **Python** اور **TypeScript** میں دستیاب ہیں۔
+اگر آپ مزید جدید کوڈ کے نمونے تلاش کر رہے ہیں، تو ہمارے [جنریٹو AI کوڈ نمونوں کے مجموعہ](https://aka.ms/genai-beg-code?WT.mc_id=academic-105485-koreyst) کو دیکھیں جو **Python** اور **TypeScript** دونوں میں دستیاب ہیں۔
 
 ## 🗣️ دیگر سیکھنے والوں سے ملیں، مدد حاصل کریں
 
-ہمارے [سرکاری Azure AI Foundry Discord سرور](https://aka.ms/genai-discord?WT.mc_id=academic-105485-koreyst) میں شامل ہوں تاکہ اس کورس کو کرنے والے دیگر سیکھنے والوں سے ملیں اور نیٹ ورک کریں اور مدد حاصل کریں۔
+ہمارے [سرکاری Azure AI Foundry Discord سرور](https://aka.ms/genai-discord?WT.mc_id=academic-105485-koreyst) میں شامل ہو کر اس کورس کو لینے والے دیگر سیکھنے والوں سے ملاقات اور نیٹ ورکنگ کریں اور سپورٹ حاصل کریں۔
 
-سوالات پوچھیں یا مصنوعات کی رائے ہمارے [Azure AI Foundry Developer Forum](https://aka.ms/azureaifoundry/forum) پر GitHub پر شیئر کریں۔
+GitHub پر ہمارے [Azure AI Foundry Developer Forum](https://aka.ms/azureaifoundry/forum) پر سوالات پوچھیں یا پروڈکٹ پر رائے دیں۔
 
 ## 🚀 اسٹارٹ اپ بنا رہے ہیں؟
 
-آج ہی Azure کریڈٹس کے ساتھ شروع کرنے کے لیے [Microsoft for Startups](https://www.microsoft.com/startups) ملاحظہ کریں۔
+آج ہی Azure کریڈٹس کے ساتھ بنانے کا آغاز کرنے کے لیے [Microsoft for Startups](https://www.microsoft.com/startups) وزٹ کریں۔
 
 ## 🙏 مدد کرنا چاہتے ہیں؟
 
-کیا آپ کے پاس تجاویز ہیں یا آپ نے املا یا کوڈ کی غلطیاں دیکھی ہیں؟ [مسئلہ اٹھائیں](https://github.com/microsoft/generative-ai-for-beginners/issues?WT.mc_id=academic-105485-koreyst) یا [پل ریکویسٹ بنائیں](https://github.com/microsoft/generative-ai-for-beginners/pulls?WT.mc_id=academic-105485-koreyst)
+کیا آپ کے پاس کوئی تجاویز ہیں یا ہجے یا کوڈ میں غلطیاں ملیں؟ [مسئلہ اٹھائیں](https://github.com/microsoft/generative-ai-for-beginners/issues?WT.mc_id=academic-105485-koreyst) یا [پول ریکوسٹ بنائیں](https://github.com/microsoft/generative-ai-for-beginners/pulls?WT.mc_id=academic-105485-koreyst)
 
 ## 📂 ہر سبق میں شامل ہے:
 
-- موضوع کا مختصر ویڈیو تعارف
+- موضوع کا ایک مختصر ویڈیو تعارف
 - README میں تحریری سبق
-- Python اور TypeScript کوڈ نمونے جو Azure OpenAI اور OpenAI API کی حمایت کرتے ہیں
-- اضافی وسائل کے لنکس تاکہ آپ اپنی تعلیم جاری رکھ سکیں
+- Azure OpenAI اور OpenAI API کی حمایت کرنے والے Python اور TypeScript کوڈ نمونے
+- مزید سیکھنے کے لیے اضافی وسائل کے لنکس
 
 ## 🗃️ اسباق
 
-| #   | **سبق کا لنک**                                                                                                                              | **تفصیل**                                                                                 | **ویڈیو**                                                                   | **اضافی سیکھنے کے وسائل**                                                             |
-| --- | -------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| 00  | [کورس سیٹ اپ](./00-course-setup/README.md?WT.mc_id=academic-105485-koreyst)                                                                   | **سیکھیں:** اپنا ترقیاتی ماحول کیسے ترتیب دیں                                            | ویڈیو جلد آ رہا ہے                                                                 | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst)         |
-| 01  | [جنریٹو AI اور LLMs کا تعارف](./01-introduction-to-genai/README.md?WT.mc_id=academic-105485-koreyst)                                          | **سیکھیں:** جنریٹو AI کیا ہے اور بڑے زبان ماڈلز (LLMs) کیسے کام کرتے ہیں۔               | [ویڈیو](https://aka.ms/gen-ai-lesson-1-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst)         |
-| 02  | [مختلف LLMs کی تلاش اور موازنہ](./02-exploring-and-comparing-different-llms/README.md?WT.mc_id=academic-105485-koreyst)                       | **سیکھیں:** اپنے استعمال کے کیس کے لیے درست ماڈل کا انتخاب کیسے کریں                      | [ویڈیو](https://aka.ms/gen-ai-lesson2-gh?WT.mc_id=academic-105485-koreyst)  | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst)         |
-| 03  | [جنریٹو AI کو ذمہ داری سے استعمال کرنا](./03-using-generative-ai-responsibly/README.md?WT.mc_id=academic-105485-koreyst)                       | **سیکھیں:** جنریٹو AI ایپلیکیشنز کو ذمہ داری سے کیسے بنائیں                              | [ویڈیو](https://aka.ms/gen-ai-lesson3-gh?WT.mc_id=academic-105485-koreyst)  | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst)         |
-| 04  | [پرومپٹ انجینئرنگ کے بنیادی اصول سمجھنا](./04-prompt-engineering-fundamentals/README.md?WT.mc_id=academic-105485-koreyst)                     | **سیکھیں:** عملی پرومپٹ انجینئرنگ کی بہترین مشقیں                                       | [ویڈیو](https://aka.ms/gen-ai-lesson4-gh?WT.mc_id=academic-105485-koreyst)  | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst)         |
-| 05  | [ایڈوانسڈ پرامپٹس بنانا](./05-advanced-prompts/README.md?WT.mc_id=academic-105485-koreyst)                                                | **سیکھیں:** پرامپٹ انجینئرنگ کی تکنیکیں کیسے لاگو کریں جو آپ کے پرامپٹس کے نتائج کو بہتر بنائیں۔ | [ویڈیو](https://aka.ms/gen-ai-lesson5-gh?WT.mc_id=academic-105485-koreyst)  | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
-| 06  | [ٹیکسٹ جنریشن ایپلیکیشنز بنانا](./06-text-generation-apps/README.md?WT.mc_id=academic-105485-koreyst)                                | **بنائیں:** Azure OpenAI / OpenAI API استعمال کرتے ہوئے ایک ٹیکسٹ جنریشن ایپ                     | [ویڈیو](https://aka.ms/gen-ai-lesson6-gh?WT.mc_id=academic-105485-koreyst)  | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
-| 07  | [چیٹ ایپلیکیشنز بنانا](./07-building-chat-applications/README.md?WT.mc_id=academic-105485-koreyst)                                     | **بنائیں:** چیٹ ایپلیکیشنز کو مؤثر طریقے سے بنانے اور انضمام کرنے کی تکنیکیں                      | [ویڈیو](https://aka.ms/gen-ai-lessons7-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
-| 08  | [سرچ ایپس ویکٹر ڈیٹا بیسز بنانا](./08-building-search-applications/README.md?WT.mc_id=academic-105485-koreyst)                        | **بنائیں:** ایک سرچ ایپلیکیشن جو ڈیٹا تلاش کرنے کے لیے ایمبیڈنگز استعمال کرتی ہے               | [ویڈیو](https://aka.ms/gen-ai-lesson8-gh?WT.mc_id=academic-105485-koreyst)  | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
-| 09  | [امیج جنریشن ایپلیکیشنز بنانا](./09-building-image-applications/README.md?WT.mc_id=academic-105485-koreyst)                        | **بنائیں:** ایک امیج جنریشن ایپلیکیشن                                                    | [ویڈیو](https://aka.ms/gen-ai-lesson9-gh?WT.mc_id=academic-105485-koreyst)  | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
-| 10  | [لو کوڈ AI ایپلیکیشنز بنانا](./10-building-low-code-ai-applications/README.md?WT.mc_id=academic-105485-koreyst)                       | **بنائیں:** لو کوڈ ٹولز استعمال کرتے ہوئے ایک جنریٹو AI ایپلیکیشن                              | [ویڈیو](https://aka.ms/gen-ai-lesson10-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
-| 11  | [فنکشن کالنگ کے ساتھ بیرونی ایپلیکیشنز کو مربوط کرنا](./11-integrating-with-function-calling/README.md?WT.mc_id=academic-105485-koreyst) | **بنائیں:** فنکشن کالنگ کیا ہے اور ایپلیکیشنز میں اس کے استعمال کے کیسز                        | [ویڈیو](https://aka.ms/gen-ai-lesson11-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
-| 12  | [AI ایپلیکیشنز کے لیے UX ڈیزائن کرنا](./12-designing-ux-for-ai-applications/README.md?WT.mc_id=academic-105485-koreyst)                         | **سیکھیں:** جنریٹو AI ایپلیکیشنز تیار کرتے وقت UX ڈیزائن کے اصول کیسے لاگو کریں                 | [ویڈیو](https://aka.ms/gen-ai-lesson12-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
-| 13  | [اپنی جنریٹو AI ایپلیکیشنز کو محفوظ بنانا](./13-securing-ai-applications/README.md?WT.mc_id=academic-105485-koreyst)                         | **سیکھیں:** AI سسٹمز کے خطرات اور ان کو محفوظ بنانے کے طریقے                                  | [ویڈیو](https://aka.ms/gen-ai-lesson13-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
-| 14  | [جنریٹو AI ایپلیکیشن لائف سائیکل](./14-the-generative-ai-application-lifecycle/README.md?WT.mc_id=academic-105485-koreyst)           | **سیکھیں:** LLM لائف سائیکل اور LLMOps کو منظم کرنے کے لیے ٹولز اور میٹرکس                      | [ویڈیو](https://aka.ms/gen-ai-lesson14-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
-| 15  | [ریٹریول آگمینٹڈ جنریشن (RAG) اور ویکٹر ڈیٹا بیسز](./15-rag-and-vector-databases/README.md?WT.mc_id=academic-105485-koreyst)        | **بنائیں:** RAG فریم ورک استعمال کرتے ہوئے ویکٹر ڈیٹا بیسز سے ایمبیڈنگز بازیافت کرنے والی ایپلیکیشن | [ویڈیو](https://aka.ms/gen-ai-lesson15-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
-| 16  | [اوپن سورس ماڈلز اور Hugging Face](./16-open-source-models/README.md?WT.mc_id=academic-105485-koreyst)                                    | **بنائیں:** Hugging Face پر دستیاب اوپن سورس ماڈلز استعمال کرتے ہوئے ایک ایپلیکیشن             | [ویڈیو](https://aka.ms/gen-ai-lesson16-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
-| 17  | [AI ایجنٹس](./17-ai-agents/README.md?WT.mc_id=academic-105485-koreyst)                                                                       | **بنائیں:** AI ایجنٹ فریم ورک استعمال کرتے ہوئے ایک ایپلیکیشن                                | [ویڈیو](https://aka.ms/gen-ai-lesson17-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
-| 18  | [LLMs کی فائن ٹوننگ](./18-fine-tuning/README.md?WT.mc_id=academic-105485-koreyst)                                                              | **سیکھیں:** LLMs کی فائن ٹوننگ کیا ہے، کیوں ضروری ہے اور کیسے کی جاتی ہے                      | [ویڈیو](https://aka.ms/gen-ai-lesson18-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
-| 19  | [SLMs کے ساتھ بنانا](./19-slm/README.md?WT.mc_id=academic-105485-koreyst)                                                              | **سیکھیں:** چھوٹے زبان کے ماڈلز کے ساتھ بنانے کے فوائد                                         | ویڈیو جلد آ رہا ہے | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
-| 20  | [Mistral ماڈلز کے ساتھ بنانا](./20-mistral/README.md?WT.mc_id=academic-105485-koreyst)                                                              | **سیکھیں:** Mistral فیملی ماڈلز کی خصوصیات اور فرق                                           | ویڈیو جلد آ رہا ہے | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
-| 21  | [Meta ماڈلز کے ساتھ بنانا](./21-meta/README.md?WT.mc_id=academic-105485-koreyst)                                                              | **سیکھیں:** Meta فیملی ماڈلز کی خصوصیات اور فرق                                             | ویڈیو جلد آ رہا ہے | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| #   | **سبق کا لنک**                                                                                                                              | **تفصیل**                                                                                      | **ویڈیو**                                                                   | **مزید سیکھنے کے وسائل**                                                      |
+| --- | -------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| 00  | [Course Setup](./00-course-setup/README.md?WT.mc_id=academic-105485-koreyst)                                                                 | **سیکھیں:** اپنا ترقیاتی ماحول کیسے ترتیب دیں                                                  | جلد ویڈیو آئے گا                                                               | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 01  | [جنریٹو AI اور LLMs کا تعارف](./01-introduction-to-genai/README.md?WT.mc_id=academic-105485-koreyst)                                          | **سیکھیں:** سمجھیں کہ جنریٹو AI کیا ہے اور بڑے زبان کے ماڈلز (LLMs) کیسے کام کرتے ہیں۔         | [ویڈیو](https://aka.ms/gen-ai-lesson-1-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 02  | [مختلف LLMs کی کھوج اور موازنہ](./02-exploring-and-comparing-different-llms/README.md?WT.mc_id=academic-105485-koreyst)                       | **سیکھیں:** اپنے استعمال کے معاملے کے لیے صحیح ماڈل کیسے منتخب کریں                            | [ویڈیو](https://aka.ms/gen-ai-lesson2-gh?WT.mc_id=academic-105485-koreyst)  | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 03  | [جنریٹو AI کو ذمہ داری سے استعمال کرنا](./03-using-generative-ai-responsibly/README.md?WT.mc_id=academic-105485-koreyst)                      | **سیکھیں:** ذمہ داری سے جنریٹو AI ایپلیکیشنز کیسے بنائیں                                      | [ویڈیو](https://aka.ms/gen-ai-lesson3-gh?WT.mc_id=academic-105485-koreyst)  | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 04  | [پرومپٹ انجینیئرنگ کے بنیادی اصول سمجھنا](./04-prompt-engineering-fundamentals/README.md?WT.mc_id=academic-105485-koreyst)                   | **سیکھیں:** تجرباتی طور پر پرومپٹ انجینیئرنگ کی بہترین مشقیں                                    | [ویڈیو](https://aka.ms/gen-ai-lesson4-gh?WT.mc_id=academic-105485-koreyst)  | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 05  | [ایڈوانسڈ پرامپٹس بنانا](./05-advanced-prompts/README.md?WT.mc_id=academic-105485-koreyst)                                                | **سیکھیں:** پرامپٹس کے نتائج کو بہتر بنانے والی پرامپٹ انجینئرنگ تکنیکوں کو کیسے لاگو کیا جائے۔ | [ویڈیو](https://aka.ms/gen-ai-lesson5-gh?WT.mc_id=academic-105485-koreyst)  | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 06  | [ٹیکسٹ جنریشن ایپلیکیشنز بنانا](./06-text-generation-apps/README.md?WT.mc_id=academic-105485-koreyst)                                | **بنائیں:** Azure OpenAI / OpenAI API کا استعمال کرتے ہوئے ایک متن پیدا کرنے والی ایپ                | [ویڈیو](https://aka.ms/gen-ai-lesson6-gh?WT.mc_id=academic-105485-koreyst)  | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 07  | [چیٹ ایپلیکیشنز بنانا](./07-building-chat-applications/README.md?WT.mc_id=academic-105485-koreyst)                                     | **بنائیں:** چیٹ ایپلیکیشنز کو مؤثر طریقے سے بنانے اور ضم کرنے کی تکنیکیں۔                        | [ویڈیو](https://aka.ms/gen-ai-lessons7-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 08  | [سرچ ایپس اور وییکٹر ڈیٹا بیسز بنانا](./08-building-search-applications/README.md?WT.mc_id=academic-105485-koreyst)                        | **بنائیں:** ایک سرچ ایپلیکیشن جو ڈیٹا تلاش کرنے کے لئے ایمبیڈنگز استعمال کرتی ہو۔                    | [ویڈیو](https://aka.ms/gen-ai-lesson8-gh?WT.mc_id=academic-105485-koreyst)  | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 09  | [امیج جنریشن ایپلیکیشنز بنانا](./09-building-image-applications/README.md?WT.mc_id=academic-105485-koreyst)                        | **بنائیں:** ایک امیج جنریشن ایپلیکیشن                                                  | [ویڈیو](https://aka.ms/gen-ai-lesson9-gh?WT.mc_id=academic-105485-koreyst)  | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 10  | [لو کوڈ AI ایپلیکیشنز بنانا](./10-building-low-code-ai-applications/README.md?WT.mc_id=academic-105485-koreyst)                       | **بنائیں:** لو کوڈ ٹولز کا استعمال کرتے ہوئے ایک تخلیقی AI ایپلیکیشن                             | [ویڈیو](https://aka.ms/gen-ai-lesson10-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 11  | [فنکشن کالنگ کے ساتھ بیرونی ایپلیکیشنز کا انضمام](./11-integrating-with-function-calling/README.md?WT.mc_id=academic-105485-koreyst) | **بنائیں:** فنکشن کالنگ کیا ہے اور ایپلیکیشنز کے لئے اس کے استعمال کے معاملات کیا ہیں۔           | [ویڈیو](https://aka.ms/gen-ai-lesson11-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 12  | [AI ایپلیکیشنز کے لیے UX ڈیزائن کرنا](./12-designing-ux-for-ai-applications/README.md?WT.mc_id=academic-105485-koreyst)                         | **سیکھیں:** تخلیقی AI ایپلیکیشنز تیار کرتے وقت UX ڈیزائن اصولوں کو کیسے لاگو کیا جائے۔         | [ویڈیو](https://aka.ms/gen-ai-lesson12-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 13  | [اپنے تخلیقی AI ایپلیکیشنز کو محفوظ بنانا](./13-securing-ai-applications/README.md?WT.mc_id=academic-105485-koreyst)                         | **سیکھیں:** AI نظاموں پر خطرات اور ان کے تحفظ کے طریقے۔                                     | [ویڈیو](https://aka.ms/gen-ai-lesson13-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 14  | [تخلیقی AI ایپلیکیشن لائف سائیکل](./14-the-generative-ai-application-lifecycle/README.md?WT.mc_id=academic-105485-koreyst)           | **سیکھیں:** LLM لائف سائیکل اور LLMOps کو سنبھالنے کے لیے ٹولز اور میٹرکس۔                      | [ویڈیو](https://aka.ms/gen-ai-lesson14-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 15  | [ریٹریول آگمینٹڈ جنریشن (RAG) اور وییکٹر ڈیٹا بیسز](./15-rag-and-vector-databases/README.md?WT.mc_id=academic-105485-koreyst)        | **بنائیں:** وییکٹر ڈیٹا بیسز سے ایمبیڈنگز بازیافت کرنے کے لیے ایک RAG فریم ورک استعمال کرتے ہوئے ایپلیکیشن | [ویڈیو](https://aka.ms/gen-ai-lesson15-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 16  | [اوپن سورس ماڈلز اور Hugging Face](./16-open-source-models/README.md?WT.mc_id=academic-105485-koreyst)                                    | **بنائیں:** Hugging Face پر دستیاب اوپن سورس ماڈلز استعمال کرتے ہوئے ایک ایپ                    | [ویڈیو](https://aka.ms/gen-ai-lesson16-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 17  | [AI ایجنٹس](./17-ai-agents/README.md?WT.mc_id=academic-105485-koreyst)                                                                       | **بنائیں:** AI ایجنٹ فریم ورک استعمال کرتے ہوئے ایک ایپلیکیشن                                  | [ویڈیو](https://aka.ms/gen-ai-lesson17-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 18  | [LLMs کی فائن ٹیوننگ](./18-fine-tuning/README.md?WT.mc_id=academic-105485-koreyst)                                                              | **سیکھیں:** LLMs کی فائن ٹیوننگ کیا ہے، کیوں اور کیسے کی جاتی ہے۔                              | [ویڈیو](https://aka.ms/gen-ai-lesson18-gh?WT.mc_id=academic-105485-koreyst) | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 19  | [SLMs کے ساتھ بنانا](./19-slm/README.md?WT.mc_id=academic-105485-koreyst)                                                              | **سیکھیں:** چھوٹے زبان ماڈلز (SLMs) کے ساتھ بنانے کے فوائد                                    | جلد ویڈیو آئے گا | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 20  | [Mistral ماڈلز کے ساتھ بنانا](./20-mistral/README.md?WT.mc_id=academic-105485-koreyst)                                                              | **سیکھیں:** Mistral فیملی ماڈلز کی خصوصیات اور ان میں فرق                                    | جلد ویڈیو آئے گا | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
+| 21  | [Meta ماڈلز کے ساتھ بنانا](./21-meta/README.md?WT.mc_id=academic-105485-koreyst)                                                              | **سیکھیں:** Meta فیملی ماڈلز کی خصوصیات اور ان میں فرق                                        | جلد ویڈیو آئے گا | [مزید جانیں](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
 
 ### 🌟 خصوصی شکریہ
 
-تمام GitHub Actions اور ورک فلو بنانے کے لیے [**جان عزیز**](https://www.linkedin.com/in/john0isaac/) کا خصوصی شکریہ
+تمام GitHub ایکشنز اور ورک فلو بنانے پر [**جان عزیز**](https://www.linkedin.com/in/john0isaac/) کا خصوصی شکریہ
 
-ہر سبق میں سیکھنے والے اور کوڈ کے تجربے کو بہتر بنانے کے لیے اہم تعاون کرنے پر [**برنہارڈ مرکلے**](https://www.linkedin.com/in/bernhard-merkle-738b73/) کا شکریہ۔
+[**برن ہارڈ مرکلے**](https://www.linkedin.com/in/bernhard-merkle-738b73/) کا ہر سبق میں کلیدی تعاون کے لیے شکریہ جنہوں نے سیکھنے کا تجربہ اور کوڈنگ تجربہ بہتر بنایا۔
 
 ## 🎒 دیگر کورسز
 
@@ -122,30 +132,30 @@ Microsoft Cloud Advocates کی جانب سے 21 اسباق پر مشتمل جا�
 
 <!-- CO-OP TRANSLATOR OTHER COURSES START -->
 ### LangChain
-[![LangChain4j for Beginners](https://img.shields.io/badge/LangChain4j%20for%20Beginners-22C55E?style=for-the-badge&&labelColor=E5E7EB&color=0553D6)](https://aka.ms/langchain4j-for-beginners)
-[![LangChain.js for Beginners](https://img.shields.io/badge/LangChain.js%20for%20Beginners-22C55E?style=for-the-badge&labelColor=E5E7EB&color=0553D6)](https://aka.ms/langchainjs-for-beginners?WT.mc_id=m365-94501-dwahlin)
+[![LangChain4j برائے ابتدائى](https://img.shields.io/badge/LangChain4j%20for%20Beginners-22C55E?style=for-the-badge&&labelColor=E5E7EB&color=0553D6)](https://aka.ms/langchain4j-for-beginners)
+[![LangChain.js برائے ابتدائى](https://img.shields.io/badge/LangChain.js%20for%20Beginners-22C55E?style=for-the-badge&labelColor=E5E7EB&color=0553D6)](https://aka.ms/langchainjs-for-beginners?WT.mc_id=m365-94501-dwahlin)
 
 ---
 
 ### Azure / Edge / MCP / Agents
-[![AZD for Beginners](https://img.shields.io/badge/AZD%20for%20Beginners-0078D4?style=for-the-badge&labelColor=E5E7EB&color=0078D4)](https://github.com/microsoft/AZD-for-beginners?WT.mc_id=academic-105485-koreyst)
-[![Edge AI for Beginners](https://img.shields.io/badge/Edge%20AI%20for%20Beginners-00B8E4?style=for-the-badge&labelColor=E5E7EB&color=00B8E4)](https://github.com/microsoft/edgeai-for-beginners?WT.mc_id=academic-105485-koreyst)
-[![MCP for Beginners](https://img.shields.io/badge/MCP%20for%20Beginners-009688?style=for-the-badge&labelColor=E5E7EB&color=009688)](https://github.com/microsoft/mcp-for-beginners?WT.mc_id=academic-105485-koreyst)
-[![AI Agents for Beginners](https://img.shields.io/badge/AI%20Agents%20for%20Beginners-00C49A?style=for-the-badge&labelColor=E5E7EB&color=00C49A)](https://github.com/microsoft/ai-agents-for-beginners?WT.mc_id=academic-105485-koreyst)
+[![AZD برائے ابتدائى](https://img.shields.io/badge/AZD%20for%20Beginners-0078D4?style=for-the-badge&labelColor=E5E7EB&color=0078D4)](https://github.com/microsoft/AZD-for-beginners?WT.mc_id=academic-105485-koreyst)
+[![Edge AI برائے ابتدائى](https://img.shields.io/badge/Edge%20AI%20for%20Beginners-00B8E4?style=for-the-badge&labelColor=E5E7EB&color=00B8E4)](https://github.com/microsoft/edgeai-for-beginners?WT.mc_id=academic-105485-koreyst)
+[![MCP برائے ابتدائى](https://img.shields.io/badge/MCP%20for%20Beginners-009688?style=for-the-badge&labelColor=E5E7EB&color=009688)](https://github.com/microsoft/mcp-for-beginners?WT.mc_id=academic-105485-koreyst)
+[![AI Agents برائے ابتدائى](https://img.shields.io/badge/AI%20Agents%20for%20Beginners-00C49A?style=for-the-badge&labelColor=E5E7EB&color=00C49A)](https://github.com/microsoft/ai-agents-for-beginners?WT.mc_id=academic-105485-koreyst)
 
 ---
  
-### جنریٹو AI سیریز
-[![Generative AI for Beginners](https://img.shields.io/badge/Generative%20AI%20for%20Beginners-8B5CF6?style=for-the-badge&labelColor=E5E7EB&color=8B5CF6)](https://github.com/microsoft/generative-ai-for-beginners?WT.mc_id=academic-105485-koreyst)
-[![Generative AI (.NET)](https://img.shields.io/badge/Generative%20AI%20(.NET)-9333EA?style=for-the-badge&labelColor=E5E7EB&color=9333EA)](https://github.com/microsoft/Generative-AI-for-beginners-dotnet?WT.mc_id=academic-105485-koreyst)
-[![Generative AI (Java)](https://img.shields.io/badge/Generative%20AI%20(Java)-C084FC?style=for-the-badge&labelColor=E5E7EB&color=C084FC)](https://github.com/microsoft/generative-ai-for-beginners-java?WT.mc_id=academic-105485-koreyst)
-[![Generative AI (JavaScript)](https://img.shields.io/badge/Generative%20AI%20(JavaScript)-E879F9?style=for-the-badge&labelColor=E5E7EB&color=E879F9)](https://github.com/microsoft/generative-ai-with-javascript?WT.mc_id=academic-105485-koreyst)
+### تخلیقی AI سیریز
+[![تخلیقی AI برائے ابتدائى](https://img.shields.io/badge/Generative%20AI%20for%20Beginners-8B5CF6?style=for-the-badge&labelColor=E5E7EB&color=8B5CF6)](https://github.com/microsoft/generative-ai-for-beginners?WT.mc_id=academic-105485-koreyst)
+[![تخلیقی AI (.NET)](https://img.shields.io/badge/Generative%20AI%20(.NET)-9333EA?style=for-the-badge&labelColor=E5E7EB&color=9333EA)](https://github.com/microsoft/Generative-AI-for-beginners-dotnet?WT.mc_id=academic-105485-koreyst)
+[![تخلیقی AI (جاوا)](https://img.shields.io/badge/Generative%20AI%20(Java)-C084FC?style=for-the-badge&labelColor=E5E7EB&color=C084FC)](https://github.com/microsoft/generative-ai-for-beginners-java?WT.mc_id=academic-105485-koreyst)
+[![تخلیقی AI (جاوا اسکرپٹ)](https://img.shields.io/badge/Generative%20AI%20(JavaScript)-E879F9?style=for-the-badge&labelColor=E5E7EB&color=E879F9)](https://github.com/microsoft/generative-ai-with-javascript?WT.mc_id=academic-105485-koreyst)
 
 ---
  
 ### بنیادی تعلیم
-[![ML for Beginners](https://img.shields.io/badge/ML%20for%20Beginners-22C55E?style=for-the-badge&labelColor=E5E7EB&color=22C55E)](https://aka.ms/ml-beginners?WT.mc_id=academic-105485-koreyst)
-[![Data Science for Beginners](https://img.shields.io/badge/Data%20Science%20for%20Beginners-84CC16?style=for-the-badge&labelColor=E5E7EB&color=84CC16)](https://aka.ms/datascience-beginners?WT.mc_id=academic-105485-koreyst)
+[![مشین لرننگ برائے ابتدائى](https://img.shields.io/badge/ML%20for%20Beginners-22C55E?style=for-the-badge&labelColor=E5E7EB&color=22C55E)](https://aka.ms/ml-beginners?WT.mc_id=academic-105485-koreyst)
+[![ڈیٹا سائنس برائے ابتدائى](https://img.shields.io/badge/Data%20Science%20for%20Beginners-84CC16?style=for-the-badge&labelColor=E5E7EB&color=84CC16)](https://aka.ms/datascience-beginners?WT.mc_id=academic-105485-koreyst)
 [![AI for Beginners](https://img.shields.io/badge/AI%20for%20Beginners-A3E635?style=for-the-badge&labelColor=E5E7EB&color=A3E635)](https://aka.ms/ai-beginners?WT.mc_id=academic-105485-koreyst)
 [![Cybersecurity for Beginners](https://img.shields.io/badge/Cybersecurity%20for%20Beginners-F97316?style=for-the-badge&labelColor=E5E7EB&color=F97316)](https://github.com/microsoft/Security-101?WT.mc_id=academic-96948-sayoung)
 [![Web Dev for Beginners](https://img.shields.io/badge/Web%20Dev%20for%20Beginners-EC4899?style=for-the-badge&labelColor=E5E7EB&color=EC4899)](https://aka.ms/webdev-beginners?WT.mc_id=academic-105485-koreyst)
@@ -153,7 +163,7 @@ Microsoft Cloud Advocates کی جانب سے 21 اسباق پر مشتمل جا�
 [![XR Development for Beginners](https://img.shields.io/badge/XR%20Development%20for%20Beginners-38BDF8?style=for-the-badge&labelColor=E5E7EB&color=38BDF8)](https://github.com/microsoft/xr-development-for-beginners?WT.mc_id=academic-105485-koreyst)
 
 ---
-
+ 
 ### کوپائلٹ سیریز
 [![Copilot for AI Paired Programming](https://img.shields.io/badge/Copilot%20for%20AI%20Paired%20Programming-FACC15?style=for-the-badge&labelColor=E5E7EB&color=FACC15)](https://aka.ms/GitHubCopilotAI?WT.mc_id=academic-105485-koreyst)
 [![Copilot for C#/.NET](https://img.shields.io/badge/Copilot%20for%20C%23/.NET-FBBF24?style=for-the-badge&labelColor=E5E7EB&color=FBBF24)](https://github.com/microsoft/mastering-github-copilot-for-dotnet-csharp-developers?WT.mc_id=academic-105485-koreyst)
@@ -162,17 +172,17 @@ Microsoft Cloud Advocates کی جانب سے 21 اسباق پر مشتمل جا�
 
 ## مدد حاصل کرنا
 
-اگر آپ پھنس جائیں یا AI ایپس بنانے کے بارے میں کوئی سوال ہو۔ MCP کے بارے میں بحث میں ساتھی سیکھنے والوں اور تجربہ کار ڈویلپرز میں شامل ہوں۔ یہ ایک معاون کمیونٹی ہے جہاں سوالات کا خیرمقدم کیا جاتا ہے اور علم آزادانہ طور پر شیئر کیا جاتا ہے۔
+اگر آپ کہیں پھنس جائیں یا AI ایپس بنانے کے بارے میں کوئی سوال ہو، تو مائیکروسافٹ کی کمیونٹی پروگرام میں شامل ہوں۔ یہ ایک معاون کمیونٹی ہے جہاں سوالات کا خیرمقدم کیا جاتا ہے اور علم کو آزادانہ طور پر بانٹا جاتا ہے۔
 
 [![Microsoft Foundry Discord](https://dcbadge.limes.pink/api/server/nTYy5BXMWG)](https://discord.gg/nTYy5BXMWG)
 
-اگر آپ کے پاس پروڈکٹ فیڈبیک ہے یا بنانے کے دوران کوئی غلطی ہو تو یہاں جائیں:
+اگر آپ کے پاس پراڈکٹ کے بارے میں تاثرات یا غلطیاں ہیں تو براہ کرم یہاں جائیں:
 
 [![Microsoft Foundry Developer Forum](https://img.shields.io/badge/GitHub-Microsoft_Foundry_Developer_Forum-blue?style=for-the-badge&logo=github&color=000000&logoColor=fff)](https://aka.ms/foundry/forum)
 
 ---
 
 <!-- CO-OP TRANSLATOR DISCLAIMER START -->
-**دستخطی دستبرداری**:  
-یہ دستاویز AI ترجمہ سروس [Co-op Translator](https://github.com/Azure/co-op-translator) کے ذریعے ترجمہ کی گئی ہے۔ اگرچہ ہم درستگی کے لیے کوشاں ہیں، براہ کرم آگاہ رہیں کہ خودکار ترجمے میں غلطیاں یا عدم درستیاں ہو سکتی ہیں۔ اصل دستاویز اپنی مادری زبان میں ہی معتبر ماخذ سمجھی جانی چاہیے۔ اہم معلومات کے لیے پیشہ ور انسانی ترجمہ کی سفارش کی جاتی ہے۔ اس ترجمے کے استعمال سے پیدا ہونے والی کسی بھی غلط فہمی یا غلط تشریح کی ذمہ داری ہم پر عائد نہیں ہوتی۔
+**تنبیہ**:  
+اس دستاویز کا ترجمہ AI ترجمہ سروس [Co-op Translator](https://github.com/Azure/co-op-translator) کے ذریعہ کیا گیا ہے۔ اگرچہ ہم درستگی کی کوشش کرتے ہیں، براہ کرم آگاہ رہیں کہ خودکار ترجمے میں غلطیاں یا بے دقتیاں ہو سکتی ہیں۔ اصل دستاویز اپنی مادری زبان میں ہی معتبر ماخذ سمجھی جانی چاہیے۔ اہم معلومات کے لیے پیشہ ور انسانی ترجمہ تجویز کیا جاتا ہے۔ اس ترجمے کے استعمال سے پیدا ہونے والی کسی بھی غلط فہمی یا غلط تشریح کی ذمہ داری ہم پر عائد نہیں ہوتی۔
 <!-- CO-OP TRANSLATOR DISCLAIMER END -->
